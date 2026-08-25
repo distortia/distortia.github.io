@@ -1,3 +1,6 @@
+- name: Airshift
+  url: https://airshift.fly.dev
+  blurb: Personal web radio. Pick a format, leave it on.
 - name: OnRotation
   url: https://onrotation.app
   blurb: Meal planning for the meals you already cook.
