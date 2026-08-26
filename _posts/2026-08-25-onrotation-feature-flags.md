@@ -30,7 +30,16 @@ We have a small user base and a known list of testers. Percentages and anonymous
 
 A flag has a unique **name** (`ai_meal_ideas`), an optional **description**, and **allowed emails**. There is no on/off switch, no percentage, no household targeting. Empty emails, or a name that is not in the table, means off. If we forget to create the flag, nobody sees the feature.
 
-Emails are stored as a comma-separated string. A join table would be cleaner to query; a textarea we edit a few times a month does not need that.
+```elixir
+schema "feature_flags" do
+  field :name, :string
+  field :description, :string
+  field :allowed_emails, :string
+  timestamps(type: :utc_datetime)
+end
+```
+
+Emails are a comma-separated string. A join table would be cleaner to query; a textarea we edit a few times a month does not need that.
 
 The check is one function: given the caller’s **scope** (user + household) and a flag name, is this user’s email on the list? Comparison is case-insensitive. Missing user or missing flag is false. We look the row up when we need it. Caching can wait until a check is actually hot.
 
@@ -38,7 +47,16 @@ The check is one function: given the caller’s **scope** (user + household) and
 
 Call sites hide the UI **and** refuse the action. LiveView events are still reachable if you know the name, so the same predicate runs before we spend money or mutate data.
 
-AI meal ideas is the live example. The feature also needs an AI backend configured (Gemini, Ollama, or OpenAI). Env says the machine can do it; the flag says which people may. Both have to be true.
+AI meal ideas is the live example. The feature also needs an AI backend configured (Gemini, Ollama, or OpenAI). Env says the machine can do it; the flag says which people may. Both have to be true:
+
+```elixir
+defp meal_ideas_enabled?(socket) do
+  scope = socket.assigns.current_scope
+  MealIdeas.available?() and FeatureFlags.enabled_for_scope?(scope, "ai_meal_ideas")
+end
+```
+
+That is the whole gate: a context function and a boolean. The LiveView, the event handlers, and the API can all ask the same question.
 
 Native apps do not evaluate flags for end users yet. They **do** manage them: the admin API is the same context, not a second source of truth.
 
