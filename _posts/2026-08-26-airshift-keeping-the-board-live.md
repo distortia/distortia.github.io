@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Keeping Airshift's Board Live"
-date: 2026-08-26 22:30:00 -0400
+date: 2026-08-26 22:00:00 -0400
 categories: [engineering, typescript]
 tags: [airshift, typescript, performance, kokoro, youtube]
 author: Nick Stalter
