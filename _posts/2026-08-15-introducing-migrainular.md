@@ -50,7 +50,7 @@ I have been ruthless about this. If a new field would make someone in pain think
 
 **Days:** sleep, water (glasses or ounces), food, caffeine, workout, and—if you use a machine—**CPAP - AHI** (events per hour), not a vendor 0–100 score.
 
-**Weather** is optional. OpenWeather is proxied through Phoenix so the API key never sits in the app. Barometric pressure gets stamped onto entries when you are online. Offline, you still save.
+**Weather** is optional. Conditions are proxied through Phoenix so the client never talks to the weather API. Barometric pressure gets stamped onto entries when you are online. Offline, you still save. We started on OpenWeather; we now use [Open-Meteo](/switching-migrainular-to-open-meteo).
 
 **Trends** are on-device charts: pain over time, overlays for sleep, caffeine, barometer, and AHI. **Export** is CSV plus a printable provider summary, including your current medication list.
 
