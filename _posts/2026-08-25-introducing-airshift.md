@@ -5,13 +5,13 @@ date: 2026-08-25 08:00:00 -0400
 categories: [product, launch]
 tags: [airshift, radio, pwa, typescript]
 author: Nick Stalter
-excerpt: "Personal web radio. Pick a format, leave it on. A DJ talks between songs. The board is at airshift.fly.dev."
+excerpt: "Personal web radio you leave on. The crate is the hour; the station is the space in between the music."
 image: /img/airshift-home.png
 ---
 
 I wanted a radio I could leave on. Not a playlist I have to skip through. Not an algorithm that forgets the format the second I blink. Something that feels like a station: a frequency, a crate, a voice that comes in over the bed and tells you what just played.
 
-That is [Airshift](https://airshift.fly.dev).
+Playlists are the songs. A station is the space in between the music. That is the part [Airshift](https://airshift.fly.dev) is for.
 
 <figure>
   <img class="shot-wide" src="/img/airshift-home.png" alt="Airshift board on standby: 101.7 Rock selected, presets down the left, On Air in the middle, empty monitor on the right">
@@ -20,7 +20,7 @@ That is [Airshift](https://airshift.fly.dev).
 
 ## What it is
 
-Airshift is a personal web radio that lives in the browser. You pick a format, hit **On Air**, and it keeps going. Songs on most hours come from hardcoded YouTube lists in a visible iframe. Breaks duck the track instead of pausing it. The DJ reads canned liners, a Wikipedia or Genius fact, optional weather, and optional headlines.
+Airshift is a personal web radio that lives in the browser. You pick a format, hit **On Air**, and it keeps going. The crate is how you pick an hour. The work is the space in between: station IDs, backsells, a fact, the bed ducked under the voice. Songs on most hours come from hardcoded YouTube lists in a visible iframe. Breaks duck the track instead of pausing it. The DJ reads canned liners, a Wikipedia or Genius fact, optional weather, and optional headlines.
 
 There is no account. There is no YouTube Music login. Add it to the home screen if you want; Bluetooth lock-screen controls use Media Session. This is not Android Auto—the car sees whatever Chrome is playing.
 

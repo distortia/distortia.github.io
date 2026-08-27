@@ -9,7 +9,7 @@ excerpt: "Kokoro was freezing the board while it wrote the next break. The visua
 image: /img/airshift-home.png
 ---
 
-[Airshift](https://airshift.fly.dev) is personal web radio in the tab. I wrote about [the product](/introducing-airshift) and [how it is built](/airshift-technical-architecture). This is the week after: the board was hitching when the DJ got ready, and that is the opposite of leaving a station on.
+[Airshift](https://airshift.fly.dev) is personal web radio in the tab. The crate is the hour. The product is the space in between the music — the ID, the backsell, the duck under the bed. I wrote about [the product](/introducing-airshift) and [how it is built](/airshift-technical-architecture). This is the week after: the board was hitching when the DJ got ready, and that is the opposite of a station.
 
 The fake visualizer is supposed to bounce the whole time. It looks like Winamp. Pausing it to “save” a YouTube hour was a non-starter. The work was: keep the bars moving, keep the buttons snappy, and still have a break ready when the song ends.
 

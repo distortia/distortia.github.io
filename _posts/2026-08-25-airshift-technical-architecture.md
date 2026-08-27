@@ -58,7 +58,7 @@ Yours 104.7 is a station whose crate you paste in (video links or JSON). Expandi
 
 ## The DJ
 
-Liners are functions, not a prompt: station ID, frontsell, backsell, skip, time check, weather, news, a Genius or wiki fact. Copy is packed into `baked-liners.json` as WAV so the first ID does not wait on the model. `npm run bake-liners` rebuilds that after copy changes.
+That in-between is the product. Liners are functions, not a prompt: station ID, frontsell, backsell, skip, time check, weather, news, a Genius or wiki fact. Copy is packed into `baked-liners.json` as WAV so the first ID does not wait on the model. `npm run bake-liners` rebuilds that after copy changes.
 
 **Kokoro** runs in the page (`onnx-community/Kokoro-82M-v1.0-ONNX`). CPU/WASM is the stable default; WebGPU is faster on some machines and garbage on others. The voice files download from Hugging Face once and cache in the browser. Uncached lines (facts, weather, news) generate **during the song**, then play at the break. If the model fails, Web Speech takes over and the hour continues.
 

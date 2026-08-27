@@ -1,6 +1,6 @@
 - name: Airshift
   url: https://airshift.fly.dev
-  blurb: Personal web radio. Pick a format, leave it on.
+  blurb: Personal web radio. The station is the space in between the music.
 - name: OnRotation
   url: https://onrotation.app
   blurb: Meal planning for the meals you already cook.
